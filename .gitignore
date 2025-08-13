@@ -1,0 +1,26 @@
+# 1. Ambiente Virtual
+# Nunca envie sua pasta de ambiente virtual. Ela contém muitas bibliotecas
+# e é específica da sua máquina. Cada desenvolvedor cria a sua.
+.venv/
+venv/
+
+# 2. Arquivo de Segredos (MUITO IMPORTANTE)
+# Contém suas senhas de banco de dados e chaves de API.
+# Este arquivo NUNCA deve ir para o GitHub por segurança.
+.env
+
+# 3. Cache do Python
+# Arquivos temporários que o Python cria para otimizar a execução.
+__pycache__/
+*.pyc
+
+# 4. Arquivos de Dados Gerados pelo Script
+# O repositório deve ter o código que GERA os dados, não os dados em si.
+# Isso mantém o repositório leve.
+*.csv
+*.parquet
+
+# 5. Configurações do Editor (VS Code)
+# Para evitar que suas configurações e preferências pessoais do editor
+# sejam enviadas para outros colaboradores do projeto.
+.vscode/
